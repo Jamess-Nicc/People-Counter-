@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+}
+
+#increment-btn {
+    border: none;
+    background: darkred;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+#save-btn {
+    border: none;
+    background: green;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+#increment-btn:hover, #save-btn:hover{
+    transform: scale(1.3);
+    transition: 0.3s ease;
+}
+
+.container-one {
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    justify-self: center;
+}
+
+#save-el {
+    font-size: 20px;
+}
+
+#entered, #count-el {
+    font-size: 40px;;
+}
